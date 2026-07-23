@@ -84,7 +84,7 @@ credit-risk-engine/
 Requires Python 3.10+.
 
 ```bash
-git clone <this-repository>
+git clone <credit-risk-engine>
 cd credit-risk-engine
 python -m venv venv
 source venv/bin/activate        # on Windows: venv\Scripts\activate
